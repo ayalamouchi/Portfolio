@@ -74,10 +74,10 @@ const Portfolio = () => {
     fr: {
       nav: ["Accueil", "À Propos", "Expérience", "Projets", "Compétences", "Certifications", "Contact"],
       hero: {
-        badge: "Développeuse Full Stack & IA",
+        badge: "Développeuse Full-Stack · Web, IA & Data",
+        description: "Développeuse Full-Stack et étudiante en Mastère Data Analysis & Business Intelligence, passionnée par l'ingénierie logicielle, la donnée et l'IA.",
         greeting: "Bonjour, je suis",
         name: "Aya Lamouchi",
-        description: "Étudiante en Systèmes d'Information passionnée par le développement web, l'intelligence artificielle et la résolution de problèmes complexes.",
         cta1: "Me Contacter",
         cta2: "Voir Projets",
         downloadCV: "Télécharger CV"
@@ -87,10 +87,10 @@ const Portfolio = () => {
         location: "Localisation",
         locationText: "Bizerte, Tunisie",
         education: "Formation",
-        educationText: "ISET Bizerte",
+        educationText: "Mastère DABI – ISET Bizerte",
         specialization: "Spécialisation",
-        specializationText: "Développement Full Stack & IA",
-        description: "Étudiante en 3ᵉ année de Licence Appliquée en Développement des Systèmes d'Information à l'ISET Bizerte. Passionnée par la programmation, le développement web et l'intelligence artificielle. Curieuse et rigoureuse, je m'investis pleinement dans les projets techniques et associatifs. Actuellement à la recherche d'un Stage de Projet de Fin d'Études (PFE) pour appliquer mes compétences dans un environnement professionnel stimulant."
+        specializationText: "Full-Stack, IA & Data",
+        description: "Diplômée d'une Licence en Développement des Systèmes d'Information et étudiante en Mastère Professionnel Data Analysis and Business Intelligence à l'ISET Bizerte. Développeuse chez Smartfuture, j'ai conçu et déployé des plateformes web intégrant l'IA, avec une architecture hexagonale et une infrastructure DevOps."
       },
       contact: {
         title: "Restons en Contact",
@@ -106,10 +106,10 @@ const Portfolio = () => {
     en: {
       nav: ["Home", "About", "Experience", "Projects", "Skills", "Certifications", "Contact"],
       hero: {
-        badge: "Full Stack Developer & AI",
+        badge: "Full-Stack Developer · Web, AI & Data",
         greeting: "Hello, I'm",
         name: "Aya Lamouchi",
-        description: "Information Systems student passionate about web development, artificial intelligence, and solving complex problems.",
+        description: "Full-Stack developer and Master's student in Data Analysis & Business Intelligence, passionate about software engineering, data and AI.",
         cta1: "Contact Me",
         cta2: "View Projects",
         downloadCV: "Download CV"
@@ -119,10 +119,10 @@ const Portfolio = () => {
         location: "Location",
         locationText: "Bizerte, Tunisia",
         education: "Education",
-        educationText: "ISET Bizerte",
+        educationText: "DABI Master's – ISET Bizerte",
         specialization: "Specialization",
-        specializationText: "Full Stack Development & AI",
-        description: "Third-year student pursuing an Applied Bachelor's Degree in Information Systems Development at ISET Bizerte. Passionate about programming, web development, and artificial intelligence. Currently seeking a Final Year Project Internship (PFE) to apply my technical, analytical, and teamwork skills in a professional environment."
+        specializationText: "Full-Stack, AI & Data",
+        description: "I hold a Bachelor's degree in Information Systems Development and I am now pursuing a Professional Master's in Data Analysis and Business Intelligence at ISET Bizerte. As a developer at Smartfuture, I have designed and deployed AI-powered web platforms using hexagonal architecture and DevOps practices."
       },
       contact: {
         title: "Let's Connect",
@@ -295,6 +295,8 @@ const Portfolio = () => {
           </div>
           <div className="space-y-8">
             {[
+              { title: language === "fr" ? "Développeuse Full-Stack" : "Full-Stack Developer", company: "Smartfuture, Tunis", period: language === "fr" ? "juil. 2026 - déc. 2026" : "Jul 2026 - Dec 2026", description: language === "fr" ? "Développement de la plateforme Certibook, mise en place du déploiement (Docker, Traefik, Flyway) et maintenance de la plateforme Smartfuture." : "Development of the Certibook platform, deployment setup (Docker, Traefik, Flyway) and maintenance of the Smartfuture platform.", tech: ["Angular", "Spring Boot", "Docker", "Traefik"] },
+              { title: language === "fr" ? "Stage de Projet de Fin d'Études" : "Final Year Project Internship", company: "Smartfuture, Tunis", period: language === "fr" ? "févr. 2026 - mai 2026" : "Feb 2026 - May 2026", description: language === "fr" ? "Conception d'une plateforme intelligente de transformation digitale : modules IA, cycle commercial B2B et déploiement en production." : "Design of an intelligent digital transformation platform: AI modules, B2B sales cycle and production deployment.", tech: ["Angular 17", "Spring Boot 3", "MySQL", "Redis"] },
               { title: language === "fr" ? "Stage en Développement Web (Perfectionnement)" : "Web Development Internship (Advanced)", company: "PLM Resources", period: language === "fr" ? "janv. 2025 - févr. 2025" : "Jan 2025 - Feb 2025", description: language === "fr" ? "Conception et développement d'une application web de certification, PLM Academy, permettant aux utilisateurs d'obtenir des certificats après avoir passé des examens sans suivre de cours." : "Design and development of a web certification application, PLM Academy, allowing users to obtain certificates after passing exams without taking courses.", tech: ["PHP", "MySQL"] },
               { title: language === "fr" ? "Stage en Développement Web (Initiation)" : "Web Development Internship (Introductory)", company: "STEG", period: language === "fr" ? "janv. 2024 - févr. 2024" : "Jan 2024 - Feb 2024", description: language === "fr" ? "Introduction aux pratiques et technologies de développement web dans un environnement professionnel." : "Introduction to web development practices and technologies in a professional environment.", tech: [] },
             ].map((exp, idx) => (
@@ -323,60 +325,13 @@ const Portfolio = () => {
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              { 
-                title: "HealthyfiTN", 
-                subtitle: language === "fr" ? "Application de santé mobile" : "Mobile health app",
-                description: language === "fr" ? "Clean and simple blogging platform with markdown support" : "Clean and simple blogging platform with markdown support", 
-                tech: ["HTML", "Tailwind", "JavaScript"], 
-                image: "/health.png",
-                githubLink: "https://github.com/rayenbenzid1/VIRTUAL-DOCTOR-ANGULAR",
-                demoLink: "#"
-              },
-              { 
-                title: "Smart-Learn", 
-                subtitle: language === "fr" ? "Plateforme éducative" : "Educational platform",
-                description: language === "fr" ? "Landing page for a game with animations and parallax effects" : "Landing page for a game with animations and parallax effects", 
-                tech: ["HTML", "CSS", "GSAP"], 
-                image: "/project2.png",
-                githubLink: "https://github.com/AmineAdded/Smart-Learn",
-                demoLink: "#"
-              },
-              { 
-                title: "SITE Conference", 
-                subtitle: language === "fr" ? "Gestion d'événements" : "Event management",
-                description: language === "fr" ? "Task tracking web app with CRUD features and clean UI" : "Task tracking web app with CRUD features and clean UI", 
-                tech: ["HTML", "CSS", "API"], 
-                image: "/conference.png",
-                githubLink: "https://github.com/AmineAdded/SITE_Conference.git",
-                demoLink: "#"
-              },
-              { 
-                title: "Mazroub", 
-                subtitle: language === "fr" ? "Gestion de transport" : "Transport management",
-                description: language === "fr" ? "Landing page for a game with animations and parallax effects" : "Landing page for a game with animations and parallax effects", 
-                tech: ["Laravel", "Spring Boot", "Vue.js"], 
-                image: "/project.png",
-                githubLink: "#",
-                demoLink: "#"
-              },
-              { 
-                title: "BusGameSimulator", 
-                subtitle: language === "fr" ? "Simulation de transport" : "Transport simulation",
-                description: language === "fr" ? "Task tracking web app with CRUD features and clean UI" : "Task tracking web app with CRUD features and clean UI", 
-                tech: ["C", "SDL1.2"], 
-                image: "/project3.png",
-                githubLink: "#",
-                demoLink: "https://youtu.be/YNaWm81Q88c?si=n4YmmN014vV1Eiba"
-              },
-              { 
-                title: "Codeforces", 
-                subtitle: language === "fr" ? "Programmation compétitive" : "Competitive programming",
-                description: language === "fr" ? "Clean and simple blogging platform with markdown support" : "Clean and simple blogging platform with markdown support", 
-                tech: ["Algorithms", "Problem Solving"], 
-                image: "/project1.png",
-                githubLink: "#",
-                demoLink: "#"
-              },
+              { title: "Smartfuture", subtitle: language === "fr" ? "Formation et certification" : "Training and certification", description: language === "fr" ? "Plateforme en production avec modules IA, anti-fraude biométrique, paiement Stripe et portfolio automatique." : "Live platform with AI modules, biometric anti-fraud, Stripe payments and automatic portfolios.", tech: ["Angular", "Spring Boot", "MySQL", "Redis", "Docker"], image: "https://smartfuture.tn/images/partage-smartfuture.jpg", githubLink: "#", demoLink: "https://smartfuture.tn/" },
+              { title: "HealthyfiTN", subtitle: language === "fr" ? "Santé numérique" : "Digital health", description: language === "fr" ? "Application web et mobile : rendez-vous médicaux, suivi santé, analyse de repas par IA et chatbot." : "Web and mobile app: medical appointments, health tracking, AI meal analysis and chatbot.", tech: ["Angular", "Spring Boot", "Kotlin", "Python"], image: "/health.png", githubLink: "https://github.com/rayenbenzid1/VIRTUAL-DOCTOR-ANGULAR", demoLink: "#" },
+              { title: "Smart-Learn", subtitle: language === "fr" ? "Plateforme éducative avec IA" : "AI learning platform", description: language === "fr" ? "Quiz interactifs, parcours adaptatifs et gamification." : "Interactive quizzes, adaptive learning paths and gamification.", tech: ["Flutter", "Spring Boot", "MySQL", "Gemini API"], image: "/project2.png", githubLink: "https://github.com/AmineAdded/Smart-Learn", demoLink: "#" },
+              { title: "SITE Conference", subtitle: language === "fr" ? "Gestion d'événements" : "Event management", description: language === "fr" ? "Inscriptions, paiement en ligne, badges et certificats." : "Registration, online payment, badges and certificates.", tech: ["TypeScript", "Laravel", "MySQL"], image: "/conference.png", githubLink: "https://github.com/AmineAdded/SITE_Conference.git", demoLink: "#" },
+              { title: "Mazroub", subtitle: language === "fr" ? "Gestion de transport" : "Transport management", description: language === "fr" ? "Réservation et suivi des trajets avec gestion des rôles." : "Trip booking and tracking with role management.", tech: ["Laravel", "Spring Boot", "Vue.js", "MongoDB"], image: "/project.png", githubLink: "#", demoLink: "#" },
+              { title: "BusGameSimulator", subtitle: language === "fr" ? "Simulation de transport" : "Transport simulation", description: language === "fr" ? "Simulation graphique du transport public urbain." : "Graphical simulation of urban public transport.", tech: ["C", "SDL1.2"], image: "/project3.png", githubLink: "#", demoLink: "https://youtu.be/YNaWm81Q88c?si=n4YmmN014vV1Eiba" },
+              { title: "Codeforces", subtitle: language === "fr" ? "Programmation compétitive" : "Competitive programming", description: language === "fr" ? "Résolution de problèmes algorithmiques." : "Solving algorithmic problems.", tech: ["Algorithms", "Problem Solving"], image: "/project1.png", githubLink: "#", demoLink: "#" },
             ].map((project, idx) => (
               <div key={idx} className="group relative bg-[#1a0b2e] rounded-3xl overflow-hidden border border-pink-500/20 hover:border-pink-500/50 transition-all hover:scale-105" onMouseEnter={() => setCursorVariant("hover")} onMouseLeave={() => setCursorVariant("default")}>
                 {/* Project Image */}
@@ -420,6 +375,7 @@ const Portfolio = () => {
 
                   {/* Action Buttons */}
                   <div className="flex gap-3">
+                    {project.githubLink !== "#" && (
                     <a 
                       href={project.githubLink}
                       target="_blank"
@@ -429,6 +385,8 @@ const Portfolio = () => {
                       <Github size={16} />
                       GitHub
                     </a>
+                    )}
+                    {project.demoLink !== "#" && (
                     <a 
                       href={project.demoLink}
                       target="_blank"
@@ -438,6 +396,7 @@ const Portfolio = () => {
                       <ArrowUpRight size={16} />
                       {language === "fr" ? "Démo" : "Live Demo"}
                     </a>
+                    )}
                   </div>
                 </div>
               </div>
@@ -484,6 +443,7 @@ const Portfolio = () => {
                 category: language === "fr" ? "Bases de Données" : "Databases", 
                 icon: Database, 
                 skills: [
+                  { name: "Redis" },
                   { name: "MongoDB", icon: <svg viewBox="0 0 32 32" className="w-5 h-5"><path d="M16 4c-.3 0-.5.1-.7.2-2.5 1.3-8.3 6.2-8.3 13.1 0 3.9 1.5 6.4 3 7.9.8.8 1.7 1.3 2.7 1.6.3.1.5.2.8.2h4.9c.3 0 .6-.1.8-.2 1-.3 1.9-.8 2.7-1.6 1.5-1.5 3-4 3-7.9 0-6.9-5.8-11.8-8.3-13.1-.1-.1-.3-.2-.6-.2z" fill="#4DB33D"/><path d="M16 6c-.2 0-.3.1-.5.1-2 1.1-6.5 5.3-6.5 11.2 0 3.3 1.2 5.4 2.4 6.7.7.7 1.4 1.1 2.2 1.3.2.1.4.1.6.1h3.7c.2 0 .4 0 .6-.1.8-.2 1.5-.6 2.2-1.3 1.2-1.3 2.4-3.4 2.4-6.7 0-5.9-4.5-10.1-6.5-11.2-.2 0-.4-.1-.6-.1z" fill="#6CAC48"/><path d="M16 28v-3c-.3 0-.5-.1-.7-.2-.8-.3-1.5-.8-2.1-1.4-1.3-1.4-2.5-3.6-2.5-6.7 0-5.3 3.9-9.1 5.3-10.1v21.4z" fill="#C9E7C9"/></svg> },
                   { name: "MySQL", icon: <svg viewBox="0 0 32 32" className="w-5 h-5"><path d="M8.7 23.3c-.4 0-.7-.1-1-.3-.5-.3-.7-.8-.5-1.4.2-.4.6-.7 1.1-.7h.3c.5.1.9.4 1 .9.1.5-.1 1-.5 1.3-.2.1-.4.2-.4.2zm14.8-.3c-.3.2-.7.3-1 .3-.2 0-.3-.1-.5-.2-.4-.3-.6-.8-.4-1.3.1-.5.5-.8 1-.9h.3c.5 0 .9.3 1.1.7.2.6 0 1.1-.5 1.4z" fill="#00758F"/><path d="M16 4C9.4 4 4 9.4 4 16s5.4 12 12 12 12-5.4 12-12S22.6 4 16 4zm0 21c-5 0-9-4-9-9s4-9 9-9 9 4 9 9-4 9-9 9z" fill="#00758F"/><path d="M16 8c-4.4 0-8 3.6-8 8s3.6 8 8 8 8-3.6 8-8-3.6-8-8-8zm-3.3 12.3c-.4 0-.7-.1-1-.3-.5-.3-.7-.8-.5-1.4.2-.4.6-.7 1.1-.7h.3c.5.1.9.4 1 .9.1.5-.1 1-.5 1.3-.2.1-.4.2-.4.2zm7.8 0c-.3.2-.7.3-1 .3-.2 0-.3-.1-.5-.2-.4-.3-.6-.8-.4-1.3.1-.5.5-.8 1-.9h.3c.5 0 .9.3 1.1.7.2.6 0 1.1-.5 1.4z" fill="#E48E00"/></svg> },
                   { name: "SQL", icon: <svg viewBox="0 0 32 32" className="w-5 h-5"><path d="M16 8c-4.4 0-8 1.8-8 4v8c0 2.2 3.6 4 8 4s8-1.8 8-4v-8c0-2.2-3.6-4-8-4z" fill="#336791"/><ellipse cx="16" cy="12" rx="8" ry="4" fill="#5294CF"/><path d="M24 16c0 2.2-3.6 4-8 4s-8-1.8-8-4v-4c0 2.2 3.6 4 8 4s8-1.8 8-4v4z" fill="#477BB0"/></svg> }
@@ -510,6 +470,8 @@ const Portfolio = () => {
                   { name: "Postman", icon: <svg viewBox="0 0 32 32" className="w-5 h-5"><path d="M28 8.6c0-.7-.5-1.3-1.2-1.5l-11-3.8c-.5-.2-1.1-.2-1.6 0l-11 3.8c-.7.2-1.2.8-1.2 1.5v14.8c0 .7.5 1.3 1.2 1.5l11 3.8c.5.2 1.1.2 1.6 0l11-3.8c.7-.2 1.2-.8 1.2-1.5V8.6z" fill="#FF6C37"/><path d="M16 12l-5 3 5 3 5-3-5-3z" fill="#fff"/></svg> }
                 ]
               },
+              { category: language === "fr" ? "IA & Données" : "AI & Data", icon: Sparkles, skills: ["DeepSeek", "Mistral AI (OCR)", "MediaPipe", "Face-api.js"] },
+              { category: "DevOps", icon: Zap, skills: ["Docker", "Traefik", "Nginx", "VPS Linux", "CI/CD"] },
               { 
                 category: language === "fr" ? "Langues" : "Languages", 
                 icon: Users, 
@@ -551,6 +513,7 @@ const Portfolio = () => {
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
+              { title: language === "fr" ? "Hackathon CodeItUp - 2e place" : "CodeItUp Hackathon - 2nd place", issuer: "CodeItUp", date: "", image: "/cert-codeitup.jpeg" },
               { title: language === "fr" ? "Challenge SITE2025 - Gagnante" : "SITE2025 Challenge - Winner", issuer: "ISET Bizerte", date: "Sept 2025", image: "/cert-site2025.jpg" },
               { title: language === "fr" ? "Attestation Bus Game Simulator" : "Bus Game Simulator Project", issuer: "ISET Bizerte", date: "Oct 2025", image: "/mini projet.jpg" },
               { title: language === "fr" ? "Certificat EF SET B2" : "EF SET B2 Certificate", issuer: "EF Standard English Test", date: "2024", image: "/cert-efset.png" },
@@ -673,7 +636,7 @@ const Portfolio = () => {
       <footer className="bg-gray-900/50 backdrop-blur-sm border-t border-pink-500/20 py-8 px-6">
         <div className="max-w-7xl mx-auto text-center">
           <p className="text-gray-400">
-            © 2025 Aya Lamouchi. {t.footer.rights}
+            © 2026 Aya Lamouchi. {t.footer.rights}
           </p>
           <p className="text-gray-500 text-sm mt-2">
             {t.footer.tagline}
